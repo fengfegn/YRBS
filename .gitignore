@@ -1,0 +1,50 @@
+# Python environments, bytecode, test and tooling caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+wheels/
+
+# Jupyter, Node.js, and local runtime output
+.ipynb_checkpoints/
+node_modules/
+logs/
+*.log
+
+# Local configuration and credentials (the placeholder template is safe to share)
+.env
+.env.*
+!configs/.env.example
+*.pem
+*.key
+
+# Editor, operating system, and document temporary files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.swp
+*.swo
+*.tmp
+
+# Local course-design material and generated intermediate audits
+/codexRead/
+/tmp_course_pdf.txt
+/data/audit_recheck/
+
+# Machine-specific Java and installer tools
+/tools/jdk17-runtime/
+/tools/jdk17-portable/
+/tools/microsoft-jdk17/
+/tools/wix-tool/

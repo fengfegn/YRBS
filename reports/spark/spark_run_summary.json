@@ -1,0 +1,21 @@
+{
+  "engine": "PySpark local[2]",
+  "input_waves": [
+    2013,
+    2015,
+    2017,
+    2019,
+    2021,
+    2023,
+    2025
+  ],
+  "input_rows": 105694,
+  "input_columns": 32,
+  "output": "data/gold/spark_behavior_distribution",
+  "runtime_seconds": 28.1,
+  "consistency": {
+    "expected_rows": 105694,
+    "rows_match": true,
+    "invalid_weights": 0
+  }
+}

@@ -1,0 +1,2 @@
+﻿model_name,roc_auc,pr_auc,brier_score,precision,recall,f1,test_n,test_positive_rate
+hist_gradient_boosting,0.607139518404535,0.1946646348786607,0.12112637074896117,0.0,0.0,0.0,9759,0.1439270074398909

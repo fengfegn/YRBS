@@ -1,0 +1,169 @@
+{
+  "all": {
+    "basis": "all",
+    "history": [
+      {
+        "survey_year": 2013,
+        "estimate": 0.13690776907262467,
+        "ci_low": 0.12561593665023266,
+        "ci_high": 0.14819960149501668,
+        "unweighted_n": 12579,
+        "outcome_field": "obesity_code"
+      },
+      {
+        "survey_year": 2013,
+        "estimate": 0.1657452340668388,
+        "ci_low": 0.15422289437945338,
+        "ci_high": 0.17726757375422422,
+        "unweighted_n": 12579,
+        "outcome_field": "overweight_code"
+      },
+      {
+        "survey_year": 2015,
+        "estimate": 0.139069085793043,
+        "ci_low": 0.12404450785456266,
+        "ci_high": 0.15409366373152333,
+        "unweighted_n": 14358,
+        "outcome_field": "obesity_code"
+      },
+      {
+        "survey_year": 2015,
+        "estimate": 0.16036226356854424,
+        "ci_low": 0.1519564949151981,
+        "ci_high": 0.16876803222189038,
+        "unweighted_n": 14358,
+        "outcome_field": "overweight_code"
+      },
+      {
+        "survey_year": 2017,
+        "estimate": 0.1562518887187069,
+        "ci_low": 0.146786403347638,
+        "ci_high": 0.1657173740897758,
+        "unweighted_n": 13146,
+        "outcome_field": "overweight_code"
+      },
+      {
+        "survey_year": 2017,
+        "estimate": 0.14781209457594172,
+        "ci_low": 0.13769010019816155,
+        "ci_high": 0.15793408895372188,
+        "unweighted_n": 13146,
+        "outcome_field": "obesity_code"
+      },
+      {
+        "survey_year": 2019,
+        "estimate": 0.1547130029697042,
+        "ci_low": 0.13685572694627524,
+        "ci_high": 0.17257027899313315,
+        "unweighted_n": 12140,
+        "outcome_field": "obesity_code"
+      },
+      {
+        "survey_year": 2019,
+        "estimate": 0.16145571143156812,
+        "ci_low": 0.1486581759575775,
+        "ci_high": 0.17425324690555874,
+        "unweighted_n": 12140,
+        "outcome_field": "overweight_code"
+      },
+      {
+        "survey_year": 2021,
+        "estimate": 0.1634151938535739,
+        "ci_low": 0.15069648585993944,
+        "ci_high": 0.17613390184720834,
+        "unweighted_n": 14896,
+        "outcome_field": "obesity_code"
+      },
+      {
+        "survey_year": 2021,
+        "estimate": 0.16020163295826276,
+        "ci_low": 0.1520995061882341,
+        "ci_high": 0.16830375972829142,
+        "unweighted_n": 14896,
+        "outcome_field": "overweight_code"
+      },
+      {
+        "survey_year": 2023,
+        "estimate": 0.14699708895841837,
+        "ci_low": 0.13721146060831677,
+        "ci_high": 0.15678271730851998,
+        "unweighted_n": 17814,
+        "outcome_field": "overweight_code"
+      },
+      {
+        "survey_year": 2023,
+        "estimate": 0.15949318908181914,
+        "ci_low": 0.14671767307509945,
+        "ci_high": 0.17226870508853884,
+        "unweighted_n": 17814,
+        "outcome_field": "obesity_code"
+      },
+      {
+        "survey_year": 2025,
+        "estimate": 0.1439270074398909,
+        "ci_low": 0.12545156696259646,
+        "ci_high": 0.16240244791718533,
+        "unweighted_n": 9759,
+        "outcome_field": "obesity_code"
+      },
+      {
+        "survey_year": 2025,
+        "estimate": 0.13318983727133027,
+        "ci_low": 0.12086235407117904,
+        "ci_high": 0.1455173204714815,
+        "unweighted_n": 9759,
+        "outcome_field": "overweight_code"
+      }
+    ],
+    "forecasts": [
+      {
+        "outcome_field": "obesity_code",
+        "forecast_year": 2026,
+        "model_name": "last_observed",
+        "estimate": 0.1439270074398909
+      },
+      {
+        "outcome_field": "overweight_code",
+        "forecast_year": 2026,
+        "model_name": "last_observed",
+        "estimate": 0.13318983727133027
+      }
+    ],
+    "backtest": [
+      {
+        "outcome_field": "obesity_code",
+        "model_name": "last_observed",
+        "mae": 0.008772821422828793,
+        "rmse": 0.00976010751961239,
+        "n": 4,
+        "selected": true
+      },
+      {
+        "outcome_field": "obesity_code",
+        "model_name": "linear",
+        "mae": 0.010219568589370245,
+        "rmse": 0.013803538090188094,
+        "n": 4,
+        "selected": false
+      },
+      {
+        "outcome_field": "overweight_code",
+        "model_name": "last_observed",
+        "mae": 0.008367424218274765,
+        "rmse": 0.009920341035449861,
+        "n": 4,
+        "selected": true
+      },
+      {
+        "outcome_field": "overweight_code",
+        "model_name": "linear",
+        "mae": 0.010218476573235546,
+        "rmse": 0.01119820955011768,
+        "n": 4,
+        "selected": false
+      }
+    ],
+    "method": "七次调查的最近值基线与线性趋势比较，按滚动回测 MAE 选择。",
+    "limitation": "2026 年为非调查年份，结果仅是探索性点外推，不是 CDC 官方数据或可靠预测；不提供预测区间。仅四个回测点，误差也受调查抽样影响，不能代表未来误差。"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "primary_data": "data/cleaned/yrbs_YYYY.parquet",
+  "sensitivity_data": "none; historical single-imputation outputs are not used for inference",
+  "population": "各调查年份美国高中生总体；每年分别推断，不将跨年权重直接相加解释为单一年份总体",
+  "outcomes": {
+    "obesity_code": "1=yes, 2=no; BMI percentile >=95",
+    "overweight_code": "1=yes, 2=no; BMI percentile >=85 and <95"
+  },
+  "design": {
+    "weight": "survey_weight",
+    "strata": "stratum",
+    "cluster": "psu",
+    "variance": "Taylor linearization for proportions/cross-tabs; within-stratum PSU replicate variance for trend and regression"
+  },
+  "planned_topics": [
+    "逐年肥胖率和超重率及变化趋势",
+    "年龄、性别、年级与肥胖状态的设计加权关联",
+    "饮食行为与肥胖状态的设计加权关联",
+    "体育活动与肥胖状态的设计加权关联"
+  ],
+  "interpretation_limits": "横断面调查仅报告关联；不作因果解释。2025 年 BMIPCT 极高 BMI 连续使用保留 CDC 限定。"
+}

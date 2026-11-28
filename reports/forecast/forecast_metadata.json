@@ -1,0 +1,12 @@
+{
+  "source": "reports/statistics/yearly_prevalence.csv; crude series",
+  "target_year": 2026,
+  "backtest_targets": [
+    2019,
+    2021,
+    2023,
+    2025
+  ],
+  "interval": null,
+  "caution": "2026 年为非调查年份，结果仅是探索性点外推，不是 CDC 官方数据或可靠预测；不提供预测区间。仅四个回测点，误差也受调查抽样影响，不能代表未来误差。"
+}

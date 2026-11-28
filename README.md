@@ -145,11 +145,11 @@ yrbs-obesity-analysis/
 │   └── render_word.ps1                     # 使用本机 Microsoft Word 导出 PDF
 ```
 
-本地还可能出现 `.venv/`、`.pytest_cache/`、`__pycache__/`、`frontend/node_modules/`、`frontend/dist/`、`logs/`、`codexRead/` 和 `tools/` 下的 JDK 工具目录。这些是运行环境、缓存、构建结果或本地历史资料，已通过 `.gitignore` 排除，不作为克隆后的安装前提。`tools/build_course_report.py` 包含原机器的绝对路径，不能直接视作跨机器通用的报告生成入口。
+
 
 ## 克隆后安装并运行
 
-下面以 **Windows 10/11、PowerShell 和桌面浏览器**为例。前端主要面向桌面；Linux/macOS 用户可使用对应的 Python/npm 命令，但一键启动脚本和 Spark 的 Windows 路径探测不适用。
+下面以 **Windows 10/11、PowerShell 和桌面浏览器**为例。前端主要面向桌面；Linux/macOS 用户可使用对应的 Python/npm 命令。
 
 ### 1. 准备软件
 
